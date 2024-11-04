@@ -11,7 +11,8 @@ const buttonVariants = cva(
       variant: {
         default: "bg-green-500 text-light-50 hover:bg-green-400",
         destructive: "bg-red-600 text-light-50 hover:bg-red-500",
-        outline: "border border-green-500 bg-light-50 text-green-500 hover:bg-light-100 hover:text-green-600",
+        outline:
+          "border border-green-500 bg-light-50 text-green-500 hover:bg-light-100 hover:text-green-600",
         secondary: "bg-gray-200 text-gray-900 hover:bg-gray-300",
         ghost: "bg-transparent hover:bg-light-100 hover:text-green-600",
         link: "text-green-500 underline-offset-4 hover:underline",
@@ -27,7 +28,7 @@ const buttonVariants = cva(
       variant: "default",
       size: "default",
     },
-  }
+  },
 );
 
 export interface ButtonProps

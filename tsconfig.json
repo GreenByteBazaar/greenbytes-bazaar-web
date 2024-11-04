@@ -21,15 +21,16 @@
       }
     ],
     "paths": {
-      "@/atoms/*": ["./components/atoms/*"],
-      "@/molecules/*": ["./components/molecules/*"],
-      "@/organisms/*": ["./components/organisms/*"],
-      "@/templates/*": ["./components/templates/*"],
-      "@/pages/*": ["./components/pages/*"],
-      "@/utils/*": ["./lib/utils/*"],
-      "@/ui/*": ["./components/ui/*"],
-      "@/lib/*": ["./lib/*"],
-      "@/hooks/*": ["./hooks/*"]
+      "@/components/*": ["./src/components/*"],
+      "@/atoms/*": ["./src/components/atoms/*"],
+      "@/molecules/*": ["./src/components/molecules/*"],
+      "@/organisms/*": ["./src/components/organisms/*"],
+      "@/templates/*": ["./src/components/templates/*"],
+      "@/pages/*": ["./src/components/pages/*"],
+      "@/utils/*": ["./src/lib/utils/*"],
+      "@/ui/*": ["./src/components/ui/*"],
+      "@/lib/*": ["./src/lib/*"],
+      "@/hooks/*": ["./src/hooks/*"]
     }
   },
   "include": [

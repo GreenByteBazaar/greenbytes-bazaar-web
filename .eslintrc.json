@@ -13,6 +13,7 @@
       { "vars": "all", "args": "after-used", "ignoreRestSiblings": false }
     ],
     "tailwindcss/no-custom-classname": "off",
-    "prettier/prettier": "error"
+    "prettier/prettier": "error",
+    "tailwindcss/classnames-order": "warn"
   }
 }

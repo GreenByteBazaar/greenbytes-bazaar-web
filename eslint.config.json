@@ -54,7 +54,8 @@
         "specialLink": ["hrefLeft", "hrefRight"],
         "aspects": ["invalidHref", "preferButton"]
       }
-    ]
+    ],
+    "tailwindcss/classnames-order": "warn"
   },
   "overrides": [
     {

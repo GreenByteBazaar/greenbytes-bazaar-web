@@ -15,7 +15,8 @@ const geistMono = localFont({
 
 export const metadata: Metadata = {
   title: "GreenByte Bazaar",
-  description: "An early web prototype for the GreenByte Bazaar graduation project.",
+  description:
+    "An early web prototype for the GreenByte Bazaar graduation project.",
 };
 
 export default function RootLayout({
